@@ -1,1 +1,7 @@
-[Team Portfolio](https://docs.google.com/presentation/d/17XL5nzTDX90no7liq5wO7g5IZ5pIcnNStsgBcHAH6c8/edit?usp=sharing)
+[Team Portfolio Document](https://github.com/jhhuang7/Karsus/blob/master/documentation/Team%20Portfolio.pdf)
+
+[Team Portfolio Video](https://youtu.be/4D2qKpAaQSg)
+
+[Product Screen Capture Demonstration](https://youtu.be/9G232y11tgw)
+
+[Kickstarter Video](https://youtu.be/iZrfQKnWdZE)
