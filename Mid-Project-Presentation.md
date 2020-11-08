@@ -1,1 +1,1 @@
-[Mid Project Presentation](https://docs.google.com/presentation/d/1Oj3Caj99j6Yb5tzrm-YvHDp041qX4WJPbTXRn8bTlPM/edit?usp=sharing)
+[Mid Project Presentation](https://github.com/jhhuang7/Karsus/blob/master/documentation/Mid%20Project%20Presentation.pdf)
