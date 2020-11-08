@@ -1,1 +1,1 @@
-[Statement of Work](https://docs.google.com/document/d/1mHBoDe6ibAdEhDMqqxnvbUaBCZCAywWTa6GzDZgkTlw/edit?usp=sharing)
+[Statement of Work](https://github.com/jhhuang7/Karsus/blob/master/documentation/Statement%20of%20Work.pdf)
